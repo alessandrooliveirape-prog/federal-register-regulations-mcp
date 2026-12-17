@@ -1,0 +1,40 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "documentNumber": { "type": "string" },
+      "title": { "type": "string" },
+      "documentType": { "type": "string" },
+      "agency": { "type": "string" },
+      "publicationDate": { "type": "string" },
+      "summary": { "type": "string" },
+      "pdfUrl": { "type": "string" },
+      "documentUrl": { "type": "string" },
+      "agencySlug": { "type": "string" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Federal Register Documents Overview",
+      "transformation": {
+        "fields": ["documentNumber", "title", "documentType", "agency", "publicationDate", "summary", "pdfUrl", "documentUrl", "agencySlug"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "documentNumber": { "label": "Doc #", "format": "text" },
+          "title": { "label": "Title", "format": "text" },
+          "documentType": { "label": "Type", "format": "text" },
+          "agency": { "label": "Agency", "format": "text" },
+          "publicationDate": { "label": "Published", "format": "text" },
+          "summary": { "label": "Summary", "format": "text" },
+          "pdfUrl": { "label": "PDF", "format": "link" },
+          "documentUrl": { "label": "Document Link", "format": "link" },
+          "agencySlug": { "label": "Agency Slug", "format": "text" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "federal-register-regulations-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Extract US Federal Register rules, proposed rules, agency notices, and Executive Orders from the official Federal Register API v1 (MCP-ready).",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  },
+  "author": "b2bdataforge",
+  "license": "ISC"
+}

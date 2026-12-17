@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "US Federal Register Regulations Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Federal Register Documents",
+      "description": "Dataset items containing US Federal Register rules, proposed rules, agency notices, and Executive Orders.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

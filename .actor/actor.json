@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "federal-register-regulations-mcp",
+  "title": "US Federal Register Rules & Executive Orders Intelligence",
+  "description": "Extract official US Federal Register rules, proposed regulations, agency notices, and Presidential Executive Orders directly from the Federal Register REST API v1 — document numbers, agencies, publication dates, summaries, PDF links, and HTML links. Fast, keyless, zero-proxy, and MCP-ready.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "./Dockerfile"
+}

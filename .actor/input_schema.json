@@ -1,0 +1,54 @@
+{
+  "title": "US Federal Register Regulations Input",
+  "description": "Query the official US Federal Register API v1 for final rules, proposed rules, agency notices, and executive orders.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "searchQuery": {
+      "title": "Keyword / Regulatory Topic (Optional)",
+      "type": "string",
+      "description": "Optional full-text regulatory search (e.g., 'artificial intelligence', 'cryptocurrency', 'tariff', 'cybersecurity').",
+      "editor": "textfield",
+      "prefill": ""
+    },
+    "documentType": {
+      "title": "Document Type",
+      "type": "string",
+      "description": "Optional Federal Register document category.",
+      "editor": "select",
+      "default": "ALL",
+      "enum": ["ALL", "RULE", "PRORULE", "NOTICE", "PRESDOCU"],
+      "enumTitles": ["All Document Types", "Final Rules (RULE)", "Proposed Rules (PRORULE)", "Agency Notices (NOTICE)", "Presidential Documents / Executive Orders (PRESDOCU)"]
+    },
+    "agencySlug": {
+      "title": "Federal Agency Slug (Optional)",
+      "type": "string",
+      "description": "Optional Federal Register agency slug (e.g., 'securities-and-exchange-commission', 'food-and-drug-administration', 'environmental-protection-agency').",
+      "editor": "textfield",
+      "prefill": ""
+    },
+    "dateFrom": {
+      "title": "Start Publication Date (YYYY-MM-DD, Optional)",
+      "type": "string",
+      "description": "Optional earliest publication date (YYYY-MM-DD).",
+      "editor": "textfield",
+      "prefill": ""
+    },
+    "dateTo": {
+      "title": "End Publication Date (YYYY-MM-DD, Optional)",
+      "type": "string",
+      "description": "Optional latest publication date (YYYY-MM-DD).",
+      "editor": "textfield",
+      "prefill": ""
+    },
+    "maxItems": {
+      "title": "Max Documents to Extract",
+      "type": "integer",
+      "description": "Maximum number of Federal Register documents to return (default 50, max 2000).",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 2000
+    }
+  },
+  "required": []
+}
